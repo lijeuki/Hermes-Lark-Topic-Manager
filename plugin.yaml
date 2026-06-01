@@ -1,0 +1,9 @@
+name: feishu-group-manager
+version: 1.0.0
+description: "Feishu/Lark group management tools — create threaded discussions, send messages, and get chat info via the lark_oapi SDK. Uses FEISHU_APP_ID + FEISHU_APP_SECRET from .env or config."
+author: NousResearch
+kind: backend
+provides_tools:
+  - feishu_get_chat_info
+  - feishu_create_thread
+  - feishu_send_group_message
